@@ -1,10 +1,6 @@
 # pacman-fullstack-golang
 Live app: https://pacman-fullstack-golang-ten.vercel.app
 
-GitHub repo: https://github.com/ncanta/pacman-fullstack-suite/tree/main/pacman-fullstack-golang/backend
-
-Project name: pacman-fullstack-golang
-
 Pacman game project with a JavaScript client and a Go backend for leaderboard APIs.
 
 The game runs locally and can be deployed with:

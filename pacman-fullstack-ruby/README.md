@@ -1,10 +1,6 @@
 # pacman-fullstack-ruby
 Live app: https://pacman-fullstack-ruby-two.vercel.app
 
-GitHub repo: https://github.com/ncanta/pacman-fullstack-suite/tree/main/pacman-fullstack-ruby/backend
-
-Project name: pacman-fullstack-ruby
-
 Pacman game project with a JavaScript client and a Ruby on Rails backend for leaderboard APIs.
 
 The game runs locally and can be deployed with:

@@ -2,8 +2,6 @@
 
 Live app: https://pacman-fullstack-php-six.vercel.app
 
-GitHub repo: https://github.com/ncanta/pacman-fullstack-suite/tree/main/pacman-fullstack-php/backend
-
 A fullstack Pacman game with a PHP backend API and JavaScript frontend deployed on Vercel.
 
 ## Features

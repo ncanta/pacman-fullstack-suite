@@ -2,10 +2,6 @@
 
 Live app: https://pacman-fullstack-java-beta.vercel.app
 
-GitHub repo: https://github.com/ncanta/pacman-fullstack-suite/tree/main/pacman-fullstack-java/backend
-
-Project name: pacman-fullstack-java
-
 Pacman game project with a JavaScript client and a Java backend for leaderboard APIs.
 
 The game runs locally and can be deployed with:
