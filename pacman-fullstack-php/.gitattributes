@@ -1,0 +1,5 @@
+# GitHub Linguist: treat the Parcel/npm frontend as vendored so the API (PHP) drives the language bar.
+frontend/** linguist-vendored
+
+# Guides are not application source for language classification.
+*.md linguist-documentation

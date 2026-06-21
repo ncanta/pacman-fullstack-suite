@@ -1,0 +1,29 @@
+# Pacman Fullstack PHP
+# Ignore Node modules
+node_modules/
+dist/
+.parcel-cache
+
+# Environment variables
+.env
+.env.local
+
+# Data files
+/backend/data/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Parcel
+.parcel-cache/
+dist/
+.vercel
+.env*.local
