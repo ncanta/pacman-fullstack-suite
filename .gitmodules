@@ -1,0 +1,15 @@
+[submodule "pacman-fullstack-dotnet"]
+	path = pacman-fullstack-dotnet
+	url = https://github.com/ncanta/pacman-fullstack-dotnet.git
+[submodule "pacman-fullstack-golang"]
+	path = pacman-fullstack-golang
+	url = https://github.com/ncanta/pacman-fullstack-golang.git
+[submodule "pacman-fullstack-java"]
+	path = pacman-fullstack-java
+	url = https://github.com/ncanta/pacman-fullstack-java.git
+[submodule "pacman-fullstack-php"]
+	path = pacman-fullstack-php
+	url = https://github.com/ncanta/pacman-fullstack-php.git
+[submodule "pacman-fullstack-ruby"]
+	path = pacman-fullstack-ruby
+	url = https://github.com/ncanta/pacman-fullstack-ruby.git
